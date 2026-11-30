@@ -1,7 +1,7 @@
 # SPORTS1.1 (***S***mall non-coding RNA annotation ***P***ipeline ***O***ptimized for ***r***RNA- and ***t***RNA-Derived ***S***mall RNAs)
 
 <!-- stats-badges:start -->
-![views total: 1,327](https://img.shields.io/badge/views%20total-1%2C327-blue?style=flat-square) ![git clones total: 966](https://img.shields.io/badge/git%20clones%20total-966-brightgreen?style=flat-square)
+![views total: 1,416](https://img.shields.io/badge/views%20total-1%2C416-blue?style=flat-square) ![git clones total: 1,001](https://img.shields.io/badge/git%20clones%20total-1%2C001-brightgreen?style=flat-square)
 <!-- stats-badges:end -->
 
 <b>If you use SPORTS1.1 in your work, please cite these papers</b>: 
@@ -1742,10 +1742,10 @@ SPORTS1.1 is available under the GNU General Public License version 3 (GPLv3).
 <!-- stats:start -->
 | Metric | This month | This year | Total |
 |---|---|---|---|
-| Repository views | ![month: 174](https://img.shields.io/badge/month-174-blue?style=flat-square) | ![year: 1,327](https://img.shields.io/badge/year-1%2C327-blue?style=flat-square) | ![total: 1,327](https://img.shields.io/badge/total-1%2C327-blue?style=flat-square) |
-| Git clones (download proxy) | ![month: 144](https://img.shields.io/badge/month-144-brightgreen?style=flat-square) | ![year: 966](https://img.shields.io/badge/year-966-brightgreen?style=flat-square) | ![total: 966](https://img.shields.io/badge/total-966-brightgreen?style=flat-square) |
+| Repository views | ![month: 263](https://img.shields.io/badge/month-263-blue?style=flat-square) | ![year: 1,416](https://img.shields.io/badge/year-1%2C416-blue?style=flat-square) | ![total: 1,416](https://img.shields.io/badge/total-1%2C416-blue?style=flat-square) |
+| Git clones (download proxy) | ![month: 179](https://img.shields.io/badge/month-179-brightgreen?style=flat-square) | ![year: 1,001](https://img.shields.io/badge/year-1%2C001-brightgreen?style=flat-square) | ![total: 1,001](https://img.shields.io/badge/total-1%2C001-brightgreen?style=flat-square) |
 
-Last updated: 2026-11-23 UTC. Git clones are used as the download proxy because GitHub does not report `master.zip` download counts.
+Last updated: 2026-11-30 UTC. Git clones are used as the download proxy because GitHub does not report `master.zip` download counts.
 <!-- stats:end -->
 
 ## Disclaimer <a id='disclaimer'></a>
