@@ -1639,22 +1639,92 @@
         "count": 13,
         "uniques": 5
       }
+    },
+    "2026-12-07": {
+      "clones": {
+        "count": 18,
+        "uniques": 11
+      },
+      "views": {
+        "count": 7,
+        "uniques": 6
+      }
+    },
+    "2026-12-08": {
+      "clones": {
+        "count": 8,
+        "uniques": 6
+      },
+      "views": {
+        "count": 4,
+        "uniques": 3
+      }
+    },
+    "2026-12-09": {
+      "clones": {
+        "count": 1,
+        "uniques": 1
+      },
+      "views": {
+        "count": 6,
+        "uniques": 6
+      }
+    },
+    "2026-12-10": {
+      "clones": {
+        "count": 0,
+        "uniques": 0
+      },
+      "views": {
+        "count": 16,
+        "uniques": 9
+      }
+    },
+    "2026-12-11": {
+      "clones": {
+        "count": 3,
+        "uniques": 3
+      },
+      "views": {
+        "count": 14,
+        "uniques": 4
+      }
+    },
+    "2026-12-12": {
+      "clones": {
+        "count": 3,
+        "uniques": 3
+      },
+      "views": {
+        "count": 8,
+        "uniques": 2
+      }
+    },
+    "2026-12-13": {
+      "clones": {
+        "count": 1,
+        "uniques": 1
+      },
+      "views": {
+        "count": 4,
+        "uniques": 4
+      }
     }
   },
   "repository": "junchaoshi/sports1.1",
   "summary": {
     "month": {
-      "clones": 19,
-      "views": 34
+      "clones": 53,
+      "views": 93
     },
     "total": {
-      "clones": 1029,
-      "views": 1469
+      "clones": 1063,
+      "views": 1528
     },
     "year": {
-      "clones": 1029,
-      "views": 1469
+      "clones": 1063,
+      "views": 1528
     }
   },
-  "updated_at_utc": "2026-12-07T08:52:29Z"
+  "updated_at_utc": "2026-12-14T14:50:13Z"
 }
